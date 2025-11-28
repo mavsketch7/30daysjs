@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+  <div class="date">Day 5: 22/09 🐱</div>
+    <section class="head">
+        <div class="content-text">
+          <h1> Another day studiying Javascript:<b> Arrays</b></h1>
+          <p>
+             An array is a collection of different data types which are ordered and changeable(modifiable).
+             An array allows storing duplicate elements and different data types.
+             An array can be empty, or it may have different data type values.
+          </p>
+        </div>
+        <div class="content-image">
+          <img src="./img/laptop.png">
+        </div>
+    </section>
+    <section class="theory">
+      <div class="grid">
+          <div class="cards">
+            <div class="content-cards">
+                        <h3>ARRAYS</h3>
+              <h2><b>How to create an empty Array</b></h2>
+              <p>
+                In <b>Javascript</b>, we can create an <b>array</b> in different ways. Let us see different ways to create an array. 
+                It is very common to use <b>const</b> instead of let to declare an array variable. If you ar using const it means you do not use that variable name again.
+              </p>
+              <button class="button" type="button" onclick="hideshow(btn)"> 
+                <span class="material-symbols-outlined">visibility</span>
+                Show example
+              </button>
+              </div>
+              <div class="codebox">
+                <code>
+                  // syntax
+                    <br>const arr = Array()
+                    <br>// or
+                    <br>// let arr = new Array()
+                    <br>console.log(arr) // []
+                </code>
+              </div>
+            </div>
+          <div class="cards">
+              <div class="content-cards">
+                          <h3>ARRAYS</h3>
+                <h2><b>How to create an Array with values</b></h2>
+                <p>Array with initial values. We use <i>length</i> property to find length of an array<br>
+                  An array can have items of <b>different data types</b>
+                </p>
+                  <button class="button" type="button" onclick="hideshow(btn)"> 
+                    <span class="material-symbols-outlined">visibility</span>
+                    Show example
+                  </button>
+              </div>
+              <div class="codebox">
+               <code>
+                    const numbers = [0, 3, 9, 7, 8, 100] // array of numbers<br>
+                    const fruits = ['banana', 'orange', 'mango', 'lemon'] // array of strings, fruits<br>
+                    const arr = [ <br>
+                      'Asabeneh',<br>
+                      250,<br>
+                      true,<br>
+                      { country: 'Finland', city: 'Helsinki' },<br>
+                      { skills: ['HTML', 'CSS', 'JS', 'React', 'Python'] }<br>
+                     ] // arr containing different data types<br>
+                                 
+                    </code>
+              </div>
+          </div>
+          <div class="cards">
+            <div class="content-cards">
+              <h3> CREATING ARRAY</h3>
+              <h2><b>Creating an array using split</b></h2>
+              <p>
+                we can split a string at different positions, and we can change to an array.
+              </p>
+              <button class="button" type="button" onclick="hideshow(this)"> 
+                <span class="material-symbols-outlined">visibility</span>
+                Show example
+              </button>
+            </div>
+            <div class="codebox">
+              <code>
+                let js = 'JavaScript'
+                  const charsInJavaScript = js.split('')
+
+                  console.log(charsInJavaScript) // ["J", "a", "v", "a", "S", "c", "r", "i", "p", "t"]
+              </code>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="content-cards">
+              <h3>ARRAY</h3>
+              <h2><b>Accessing array items using index</b></h2>
+              <p>
+                We access each element in an array using their index. An array index starts from 0. 
+                The picture below clearly shows the index of each element in the array
+              </p>
+              <button class="button" type="button" onclick="hideshow(btn)"> 
+                  <span class="material-symbols-outlined">visibility</span>
+                  Show example
+              </button>
+            </div>
+            <div class="codebox">
+              <code>
+                  const fruits = ['banana', 'orange', 'mango', 'lemon'] <br>
+                  let firstFruit = fruits[0]  
+              </code>
+            </div>
+          </div>
+          <div class="cards">
+            <div class="content-cards">
+              <h3>MODIFYING ARRAY</h3>
+              <h2><b>Modifying array element</b></h2>
+              <p>An array is <b>mutable</b>(modifiable).
+                Once an array is created, we can modify the contents of the array elements.</p>
+              <button class="button" type="button" onclick="hideshow(this)">
+                <span class="material-symbols-outlined">visibility</span>
+                Show example
+              </button>
+            </div>
+            <div class="codebox hidden">
+              <code>
+                const numbers = [1, 2, 3, 4, 5] <br>
+                numbers[0] = 10      // changing 1 at index 0 to 10 <br>
+                numbers[1] = 20      // changing  2 at index 1 to 20
+              </code>
+            </div>
+          </div>
+          
+         <div class="cards">
+           <div class="content-cards">
+             <h3>MANIPULATE ARRAY</h3>
+             <h2><b>Methods to manipulate array</b></h2>
+             <p>There are different methods to manipulate an array. 
+              These are some of the available methods to deal with arrays:
+            </p>
+             <button class="button" type="button" onclick="hideshow(this)">
+               <span class="material-symbols-outlined">visibility</span>
+               Show example
+             </button>
+           </div>
+           <div class="codebox hidden">
+             <code>
+              <ul>
+                <li>lenght</li>
+                <li>concat</li>
+                <li>indexOf</li>
+                <li>slice</li>
+                <li>join</li>
+                <li>toString</li>
+                <li>includes</li>
+                <li>lastIndexOfº</li>
+                <li>isArray </li>
+                <li>fill</li>
+                <li>push</li>
+                <li>pop</li>
+                <li>shift</li>
+                <li>unshift</li>
+              </ul>
+             </code>
+           </div>
+         </div> 
+         <div class="cards fill">
+           <div class="content-cards">
+             <h3>MANIPULATE ARRAYS <b>Extended</b></h3>
+             <h2><b>Array</b></h2>
+             <p>To create an array</p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+              const arr = Array() // creates an an empty array <br>
+              console.log(arr) <br>
+
+              const eightEmptyValues = Array(8) // it creates eight empty values <br>
+              console.log(eightEmptyValues) // [empty x 8]
+             </code>
+           </div>
+
+            <div class="content-cards">
+             <h2><b>.fill</b></h2>
+             <p>Fill all the array elemnents with a static value</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+              const arr = Array() // creates an an empty array <br>
+              console.log(arr) <br>
+
+              const eightXvalues = Array(8).fill('X') // it creates eight element values filled with 'X'<br>
+              console.log(eightXvalues) // ['X', 'X','X','X','X','X','X','X']<br>
+
+              const eight0values = Array(8).fill(0) // it creates eight element values filled with '0' <br>
+              console.log(eight0values) // [0, 0, 0, 0, 0, 0, 0, 0] <br>
+
+              const four4values = Array(4).fill(4) // it creates 4 element values filled with '4' <br>
+              console.log(four4values) // [4, 4, 4, 4]
+             </code>
+           </div>
+            
+           <div class="content-cards">
+             
+             <h2><b>.concat</b></h2>
+             <p>to concatenate two arrays.</p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+              const firstList = [1, 2, 3] <br>
+              const secondList = [4, 5, 6] <br>
+              const thirdList = firstList.concat(secondList) <br>
+
+              console.log(thirdList) // [1, 2, 3, 4, 5, 6]
+             </code>
+           </div>
+           <div class="content-cards">
+             
+             <h2><b>.lenght</b></h2>
+             <p>to know the array size</p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+                const numbers = [1, 2, 3, 4, 5] <br>
+                console.log(numbers.length) // -> 5 is the size of the array
+             </code>
+           </div>
+
+                      <div class="content-cards">
+             
+             <h2><b>indexOf</b></h2>
+             <p>to check if an items exist in an array. If it exist return the index else it returns <b>-1</b>></p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+                const numbers = [1, 2, 3, 4, 5] <br>
+
+                console.log(numbers.indexOf(5)) // -> 4 <br>
+                console.log(numbers.indexOf(0)) // -> -1
+             </code>
+           </div>
+
+                                 <div class="content-cards">
+             
+             <h2><b>Check an element if it exist in an array</b></h2>
+             <p>We use conditional or ternary</p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+                  // let us check if a banana exist in the array <br>
+
+                  const fruits = ['banana', 'orange', 'mango', 'lemon']<br>
+                  let index = fruits.indexOf('banana')  // 0<br>
+
+                  if(index === -1){<br>
+                    console.log('This fruit does not exist in the array')  <br>
+                  } else {<br>
+                      console.log('This fruit does exist in the array')<br>
+                  }<br>
+                  // This fruit does exist in the array
+             </code>
+           </div>
+         
+                                            <div class="content-cards">
+             
+             <h2><b>.lastIndexOf</b></h2>
+             <p> It gives the position of the last item in the array. If it exist, it returns the index else it returns <b>-1</b></p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+                      const numbers = [1, 2, 3, 4, 5, 3, 1, 2] <br>
+
+                      console.log(numbers.lastIndexOf(2)) // 7
+             </code>
+           </div>
+
+                                                       <div class="content-cards">
+             
+             <h2><b>.includes</b></h2>
+             <p> To check if an item exist in an array. If it exist it returns the true else it returns false</p>
+
+           </div>
+           <div class="codebox hidden">
+             <code>
+                const numbers = [1, 2, 3, 4, 5] <br>
+
+                console.log(numbers.includes(5)) // true <br>
+                console.log(numbers.includes(0)) // false
+             </code>
+           </div>
+
+           
+            <div class="content-cards">
+             
+             <h2><b>.push</b></h2>
+             <p> To add item in the end</p>
+
+            </div>
+             <div class="codebox hidden">
+             <code>
+              // syntax <br>
+              const arr  = ['item1', 'item2','item3']<br>
+              arr.push('new item')<br>
+              console.log(arr)<br>
+              // ['item1', 'item2','item3','new item']
+             </code>
+           </div>
+
+            <div class="content-cards">
+             
+             <h2><b>.pop</b></h2>
+             <p> Removing item in the end</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+                  const numbers = [1, 2, 3, 4, 5] <br>
+                  numbers.pop() // -> remove one item from the end <br>
+                  console.log(numbers) // -> [1,2,3,4]
+             </code>
+           </div>
+
+             <div class="content-cards">
+             
+             <h2><b>.shift</b></h2>
+             <p> Remove an item from the beginning of the array</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+                      const numbers = [1, 2, 3, 4, 5] <br>
+                      numbers.shift() // -> remove one item from the beginning <br>
+                      console.log(numbers) // -> [2,3,4,5]
+             </code>
+           </div>
+
+                        <div class="content-cards">
+             
+             <h2><b>.unshift</b></h2>
+             <p> Adding array element in the beginning of the array.</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+                  const numbers = [1, 2, 3, 4, 5] <br>
+                  numbers.unshift(0) // -> add one item from the beginning <br>
+                  console.log(numbers) // -> [0,1,2,3,4,5]
+             </code>
+           </div>
+
+                                   <div class="content-cards">
+             
+             <h2><b>.sort / .reverse</b></h2>
+             <p> arrange array elements in ascending order.</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+              const webTechs = [ <br>
+                  'HTML', <br>
+                  'CSS', <br>
+                  'JavaScript',<br>
+                  'React',<br>
+                  'Redux',<br>
+                  'Node',<br>
+                  'MongoDB'<br>
+                ]<br>
+
+                webTechs.sort()<br>
+                console.log(webTechs) // ["CSS", "HTML", "JavaScript", "MongoDB", "Node", "React", "Redux"]<br>
+
+                webTechs.reverse() // after sorting we can reverse it<br>
+                console.log(webTechs) // ["Redux", "React", "Node", "MongoDB", "JavaScript", "HTML", "CSS"]
+             </code>
+           </div>
+
+                                              <div class="content-cards">
+             
+             <h2><b>Array of arrays</b></h2>
+             <p> An array can store different data type including an array itself.</p>
+
+            </div>
+           <div class="codebox hidden">
+             <code>
+                  const firstNums = [1, 2, 3] <br>
+                  const secondNums = [1, 4, 9] <br>
+
+                  const arrayOfArray =  [[1, 2, 3], [1, 2, 3]] <br>
+                  console.log(arrayOfArray[0]) // [1, 2, 3] <br>
+             </code>
+           </div>
+      </div>
+    </section>
+    <script src="hideshow.js"></script>
+  </body>
+</html>

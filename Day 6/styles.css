@@ -1,0 +1,149 @@
+::selection {
+  background: #FF0099;
+  color: black;
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background: #FF0099;
+  color: black;
+  text-shadow: none;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color:black;
+    font-family:'Noto Sans';
+    padding:2em;
+    color:aliceblue;
+
+        background-image: url(./img/loop.jpg);
+    
+ 
+    background-repeat:no-repeat;
+
+
+}
+.date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+}
+
+/*fonts*/
+h1{
+    line-height: 1.6em;
+}
+h2{
+    font-size:32px;
+}
+/*End fonts*/
+
+.hero{
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    gap:25px;
+    padding-bottom: 3em;
+    
+}
+
+.title{
+    display:flex;
+    justify-content: center;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+}
+
+/*responsive grid*/
+@media (max-width:600px) {
+    .grid{
+        display:flex;
+        gap:20px;
+        flex-direction: column;
+    }
+}
+
+/*responsive grid*/
+.cards h2{
+    font-size:26px;
+}
+.cards{
+    padding:1em;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-between;
+        background: rgba(51, 51, 51, 0.356);
+        border-radius: 16px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(8.9px);
+        -webkit-backdrop-filter: blur(8.9px);
+}
+
+/* Cards images */
+.imghead{
+    border-radius:12px;
+
+    height:200px;
+}
+
+.imghead.loop1{
+    background-image:url(./img/loopcard\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.imghead.loop2{
+    background-image:url(./img/loopcard\ \(1\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.imghead.loop3{
+    background-image:url(./img/loopcard\ \(3\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.imghead.loop4{
+    background-image:url(./img/loopcard\ \(5\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.imghead.loop5{
+    background-image:url(./img/loopcard\ \(4\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.imghead.loop6{
+    background-image:url(./img/loopcard\ \(6\).jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+
+/*End cards images*/
+
+.codebox {
+  text-align: left;
+  background-color: #0b0b0c; /* dark background */
+  color: #ffffff;            /* text color */
+  font-family: 'Fira Code', 'Courier New', monospace; /* monospaced font */
+  font-size: 14px;
+  padding: 12px 16px;        /* inner spacing */
+  border-radius: 12px;       /* rounded corners */
+  overflow-x: auto;           /* horizontal scroll if content too long */
+  white-space: pre;           /* preserve spaces and line breaks */
+  line-height: 1.5;
+  margin: 10px 0;             /* spacing around the box */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  height: 260px;
+}
+
+footer{
+    padding-bottom:4rem;
+}

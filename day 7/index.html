@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <head>
+     <link rel="stylesheet" href="styles.css">
+     <title> Day 7: Functions </title>
+
+    </head>
+    
+    <body>
+        <div class="header">
+           
+        </div>
+        <div class="date">Day 7: 30/09 🦅</div>
+
+        <section class="hero">
+            <h1>Today we will see Functions</h1>
+            <img class="tiger" src="img/tiger.webp">
+            <p> But with and <b>old school </b>style</p>
+        </section>
+        <div class="grid">
+            <div class="card">
+                <h2>
+                    WTF is a function?
+                </h2>
+                <p>
+                    A reusable block of code to perform a certain task. Declared with a keyword and ()<br>
+                    Must be
+                </p>
+                <ul>
+                    <li>Clean and easy to read</li>
+                    <li>Reusable</li>
+                    <li>Easy to test</li>
+                    
+                </ul>
+                <h3>How to declare a function?</h3>
+                <code>
+                 <span style="color:#ff7b72">function</span> <span style="color:#6314e4">functionName</span>()<br>
+                    //code goes header<br>
+                    <span style="color:#6314e4">functionName</span>() //calling the function
+                </code>
+                </code>
+            </div>
+            <div class="tattoo">
+                <img src="./img/skull.webp" >
+
+            </div>
+                        <div class="card">
+                <h2>Function without a parameter</h2>
+                <p>Nothing between ( )</p>
+                <code>
+                   // function without parameter,  a function which make a number square
+                    function square() {
+                    let num = 2
+                    let sq = num * num
+                    console.log(sq)
+                    }
+
+                    square() // 4 
+                </code>
+            </div>
+            <div class="card">
+                <h2>Function returning Value</h2>
+                <p>Function can also return values, if a function does not return values the value of the function is undefined.<br>
+                We can return a value for example, printing it.</p>
+                <code>
+                    function printFullName (){
+      let firstName = 'Asabeneh'
+      let lastName = 'Yetayeh'
+      let space = ' '
+      let fullName = firstName + space + lastName
+      return fullName
+}
+console.log(printFullName())
+                </code>
+            </div>
+            <div class="card">
+                <h2>Function with a parameter </h2> 
+                <p>We can pass different data types: number, string, boolean, object, function as a parameter <br>
+                 <b>*We can have two or many parameters*</b>                
+                </p>
+                <code>
+ // function with one parameter
+function functionName(parm1) {
+  //code goes her
+}
+functionName(parm1)                   
+                </code>
+            </div>
+            <div class="card">
+                <h2>Anonymous function</h2>
+                <p></p>
+                <code>
+                    
+
+                </code>
+            </div>
+        </div>
+        <div class="banner">
+            <img src="./img/snake.webp">
+        </div>
+
+                <div class="grid">
+            <div class="tattoo">
+                <img src="./img/hawk.webp" >
+
+            </div>
+            <div class="card">
+                <h2>Expression function</h2>
+                <p>A function without name, we assign it to a variable. To return a value we should call the variable.</p>
+                <code>
+                    // Function expression
+                    const square = function(n) {
+                    return n * n
+                    }
+
+                    console.log(square(2)) // -> 4
+                </code>
+            </div>
+            <div class="card">
+                <h2>Self invoking Functions</h2>
+                <p>Not need to be called to return a value.</p>
+                <code>
+(function(n) {<br>
+  console.log(n * n)<br>
+})(2) // 4, but instead of just printing if we want to return and store the data, we do as shown below<br>
+
+let squaredNum = (function(n) {<br>
+  return n * n<br>
+})(10)<br>
+
+console.log(squaredNum)
+                </code>
+            </div>
+            <div class="card">
+                <h2>Arrow function</h2> 
+                <p>Arrow function uses arrow instead of the keyword function to declare a function. Let us see both function declaration and arrow function.                
+                </p>
+                <code>
+const square = n => {<br>
+  return n * n<br>
+}<br>
+
+console.log(square(2))  // -> 4                  
+                </code>
+            </div>
+            <div class="card">
+                <h2>Function with default parameters</h2>
+                <p>Sometimes we pass default values to parameters, when we invoke the function if we do not pass an argument the default value will be used. Both function declaration and arrow function can have a default value or values.</p>
+                <code>
+                    
+// syntax <br>
+// Declaring a function<br>
+function functionName(param = value) {<br>
+  //codes<br>
+}<br>
+
+// Calling function<br>
+functionName()<br>
+functionName(arg)
+                </code>
+            </div>
+        <div class="tattoo">
+            <img class="sword" src="img/sword.webp">
+        </div>
+        </div>
+        
+
+      
+    </body>
+</html>

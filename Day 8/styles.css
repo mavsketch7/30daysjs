@@ -1,0 +1,246 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root{
+    --bg-color:#FFFBE8;
+    --headers:#ae240f;
+    --text:#086294;
+}
+
+::selection {
+  background:black;
+  color:white;
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background: black;
+  color: white;
+  text-shadow: none;
+}
+
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    background-color:var(--bg-color);
+    font-family:'DM Sans';
+    max-width:1100px;
+    padding:1rem;
+    padding-bottom:50px;
+
+}
+.date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    font-family: 'DM Sans';
+    font-weight: 700;
+    color: rgb(150, 150, 150);
+}
+
+/*Font*/
+@font-face {
+  font-family: 'Cartoon';        
+  src: url(./font/Batuphat\ Script.otf) format('truetype');
+}
+@font-face {
+    font-family: 'DM Sans';
+    src: url(./font/DMSans.ttf);
+}
+
+/*Headers*/
+h1{
+    font-family: 'Cartoon';
+    color:var(--headers);
+    font-size:5vw;
+}
+h2{
+    font-family: 'Cartoon';
+    color: var(--headers);
+}
+h3{
+    font-family: 'Cartoon';
+    font-size: 18px;
+    font-weight: 400;
+    color:var(--text)
+}
+p{
+    font-family: 'DM Sans';
+    color:var(--text);
+}
+li{
+    font-family: 'DM Sans';
+    color:var(--text);
+    font-size:14px;
+}
+/*Content styles*/
+.hero{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:100px;
+    
+    border-radius:24px;
+    padding:4rem;
+    /*box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;*/
+}
+.heroimg{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.heroimg img{
+    width:400px;
+}
+.flex{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:1.5px solid var(--headers);
+    border-radius:16px;
+    gap:50px;
+    padding:20px 0 20px 0;
+    margin-top:50px;
+}
+
+hr{
+    text-align: left;
+}
+.card-content{
+    width: 45%;
+    text-align: left;
+}
+.roshi{
+    max-width:280px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap:50px;
+    margin-top:50px
+}
+.cards{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border:1.5px solid var(--headers);
+    border-radius:16px;
+    padding:20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.cards h2{
+    text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.advice{
+    text-align: center;
+    background-color:var(--text);
+    border-radius:16px;
+    padding:10px 25px 10px 25px;
+    margin-top:50px;
+    margin-bottom:50px;
+}
+.advice h3{
+    color:white !important;
+    font-family: 'DM Sans';
+    font-size:16px;
+}
+.skull{
+    width: 240px;
+}
+.code{
+  display: block;           /* hace que ocupe toda la línea */
+  max-width: 100%;          /* nunca más ancho que la card */
+  white-space: pre-wrap;    /* permite romper líneas largas */
+  word-break: break-word;   /* fuerza salto de palabra si hace falta */
+  overflow-wrap: break-word;/* soporte extra para navegadores */
+
+
+    font-weight: 600;
+    background-color:rgba(11, 83, 160, 0.2);
+    padding:10px;
+    border-radius:4px;
+}
+.ghost{ 
+    margin:auto;
+    width:100px;
+}
+.pc{
+    width: 200px;
+}
+.imgcard{
+    margin:auto;
+    width:40%
+}
+.end{
+    background-color: #e5e5f7;
+opacity: 0.8;
+background-image: radial-gradient(circle at center center, #444cf7, #e5e5f7), repeating-radial-gradient(circle at center center, #444cf7, #444cf7, 10px, transparent 20px, transparent 10px);
+background-blend-mode: multiply;
+    background-color: var(--headers);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.end h2{
+    color:white;
+    font-size:100px
+}
+
+footer{
+    margin-top:50px;
+    text-align: center;
+}
+
+.button{
+    border:solid 1px var(--headers);
+    border-radius:32px;
+    padding:15px;
+    font-family: 'DM Sans';
+    font-weight: 900;
+    font-size:18px;
+    width:280px;
+}
+/*Responsive*/
+@media (max-width:700px){ 
+h1{
+    font-size:70px;
+}
+h2{
+    font-size:21px;
+}
+.hero{
+    display:flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    gap:24px;
+}
+.heroimg img{
+    width: 100%;
+}
+.flex{
+    display:flex;
+    flex-direction: column;
+}
+.card-content{
+    width: 90%;
+}
+.grid{
+    display:grid;
+    grid-template-columns: 1fr;
+}
+}

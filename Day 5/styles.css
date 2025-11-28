@@ -1,0 +1,273 @@
+::selection {
+  background: #FF0099;
+  color: black;
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background: #FF0099;
+  color: black;
+  text-shadow: none;
+}
+
+
+/* 🔧 1. Box sizing global */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 🔧 2. Imágenes fluidas */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 🔧 3. Evitar que hijos de flex/grid fuercen overflow */
+.grid > *, .cards > * {
+  min-width: 0;
+}
+
+/* 🔧 4. Sustituir anchos fijos por max-width */
+.content-text {
+  max-width: 450px;
+  width: 100%; /* se adapta */
+}
+.content-image img {
+  max-width: 550px;
+  width: 100%; /* nunca excede el viewport */
+}
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Noto Sans';
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    cursor:cell;
+    box-sizing: border-box;
+}
+.date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+}
+/*Fonts*/
+h1{
+    color:whitesmoke;
+    font-size:42px;
+    letter-spacing: normal;
+}
+h2{
+    font-weight: bold;
+    color:#202124;
+}
+h3{
+    font-size:14px;
+    color:#414141;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+p{
+    color:#202124;
+}
+/*End fonts*/
+.material-symbols-outlined{
+    font-size:22px;
+}
+.head{
+    margin-top:2.5em;
+    
+    width: 100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+    gap:50px;
+    background: linear-gradient(to bottom, #323232 0%, #3F3F3F 40%, #1C1C1C 150%), linear-gradient(to top, rgba(255,255,255,0.40) 0%, rgba(0,0,0,0.25) 200%);
+    background-blend-mode: multiply;
+    height: 50vh;
+
+    box-sizing: border-box;
+}
+.content-text{
+    width: 450px;
+}
+.content-text p{
+    color:whitesmoke;
+    font-size:18px;
+}
+.content-image img{
+    width:550px;
+}
+
+.theory{
+    display:flex;
+    justify-content: center;
+    padding-top:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 16px;
+}
+
+/*.maxw{
+      grid-column-start: 1;
+grid-column-end: 3;
+
+}*/
+
+.cards{
+    border: 1px solid #20212427;
+    border-radius:16px;
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 1fr;
+    align-items: stretch;
+    
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    gap:25px;
+    padding:20px;
+    margin:0;
+    will-change: transform, box-shadow;
+    transform: translateZ(0);
+     backface-visibility: hidden;
+}
+.cards:hover{
+    transform: translate(-1px,-1px);
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    
+}
+/**/
+.cards.fill{
+    max-width: none;
+    grid-column: 1 / -1;
+}
+.cards.fill .content-cards {
+  display: flex;
+  justify-content: flex-start;
+}
+/**/
+.content-cards{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.content-cards p{
+    font-size:13px;
+}
+button{
+    border:1px solid #000000;
+    padding:5px;
+    border-radius:45px;
+    background-color: transparent;
+    font-weight: 400;
+    font-family: 'Noto Sans';
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+.button:hover{
+    background-color:#414141;
+    color:whitesmoke;
+     transition: all 0.34s ease-in;
+     cursor: pointer;
+
+}
+.codebox{
+    border: 2px solid #000000a9;
+    align-items: center;
+    justify-content: center;
+    background-color:#3F3F3F;
+    color:whitesmoke;
+    padding:10px;
+    height:auto;
+    border-radius:12px;
+background-color: #0b0b0c;
+opacity: 0.8;
+background: radial-gradient(circle, transparent 20%, #0b0b0c 20%, #0b0b0c 80%, transparent 80%, transparent), radial-gradient(circle, transparent 20%, #0b0b0c 20%, #0b0b0c 80%, transparent 80%, transparent) 25px 25px, linear-gradient(#111111 2px, transparent 2px) 0 -1px, linear-gradient(90deg, #111111 2px, #0b0b0c 2px) -1px 0;
+background-size: 50px 50px, 50px 50px, 25px 25px, 25px 25px;
+    
+}
+    
+
+/*Responsive*/
+/* Tablet (pantallas hasta 1024px) */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr; /* 👈 de 2 pasa a 1 columna */
+  }
+
+  .cards {
+    grid-template-columns: 1fr; /* 👈 el contenido interno también en 1 columna */
+    max-width: 100%;
+  }
+
+  .content-text,
+  .content-image img {
+    width: 100%; /* Ajusta los anchos */
+  }
+
+  .head {
+    flex-direction: column; /* 👈 Para que imagen y texto se apilen */
+    height: auto;
+    padding: 2em;
+    text-align: center;
+  }
+}
+
+/* Móvil (pantallas hasta 600px) */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .content-text p {
+    font-size: 16px;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .head {
+    gap: 20px;
+    padding: 1.5em;
+  }
+
+  .content-image img {
+    width: 100%;
+  }
+}
+
+  .grid {
+    padding: 12px; /* 👈 margen interior del grid */
+  }
+
+@media (max-width: 768px) {
+  .cards {
+    transform: none !important; /* elimina el translateZ */
+  }
+
+  .cards:hover {
+    transform: none !important; 
+    box-shadow: none;        
+  }
+}
+

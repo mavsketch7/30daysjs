@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+  <div class="date">Day 3: 17/09 🐱</div>
+  <h1>Booleans, undefined, null, date object</h1>
+  <div class="grid">
+    <div class="cards">
+    <h3>Truthy values</h3>
+      <ul>
+        <li>All number are truthy except zero</li>
+        <li>All string are truthy except an empty string</li>
+        <li>The boleean true</li>
+      </ul>
+     </div>
+    <div class="cards">
+      <h3>Falsy values</h3>
+      <ul>
+        <li>0</li>
+        <li>"" (empty string)</li>
+        <li>false</li>
+        <li>null</li>
+        <li>undefined</li>
+        <li>NaN (Not a Number)</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <h6></h6>
+    </div>
+  </div>
+  <h2> Operators</h2>
+  
+  <div class="grid">
+
+    <div class="cards">
+        <h3>Operators</h3>
+        <ul>
+          <li>+ (addition)</li>
+          <li>- (subtraction)</li>
+          <li>* (multiplication)</li>
+          <li>/ (division)</li>
+          <li>% (modulus)</li>
+          <li>++ (increment)</li>
+          <li>-- (decrement)</li>
+    </div>
+
+    <div class="cards">
+      <h3> Comparasion Operators</h3>
+      <ul>
+        <li>== (equal to)</li>
+        <li>=== (strict equal to)</li>
+        <li>!= (not equal to)</li>
+        <li>!== (strict not equal to)</li>
+        <li>&lt; (less than)</li>
+        <li>&lt;= (less than or equal to)</li>
+        <li>&gt; (greater than)</li>
+        <li>&gt;= (greater than or equal to)</li>
+    </div>
+
+    <div class="cards">
+      <h3>Logical Operators</h3>
+      <ul>
+        <li>&& (logical AND)</li>
+        <li>|| (logical OR)</li>
+        <li>! (logical NOT)</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <h3>Logical Operators</h3>
+      <ul>
+        <li>&& (logical AND)</li>
+        <li>|| (logical OR)</li>
+        <li>! (logical NOT)</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <h3>Increment Operators</h3>
+      <ul>
+        <li>Pre increment: ++num</li>
+        <li>Post icrement: num++</li>
+    </div>
+    <div class="cards">
+      <h3>Decrement Operators</h3>
+      <ul>
+        <li>Pre decrement: --num</li>
+        <li>Post decrement: num--</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <h3>Ternary Operator</h3>
+      <ul>
+        <li>condition ? expr1 : expr2</li>
+        <li>If condition is true, return expr1, otherwise return expr2</li>
+      </ul>
+    </div>
+  </div>
+  <h2> Windows Methods</h2>
+  <div class="grid">
+    <div class="cards">
+      <h3>Alert</h3>
+      <ul>
+        <li>window.alert("message")</li>
+        <li>Displays an alert box with a message and an OK button</li>
+      </ul>
+              <button onclick="alert('This is an alert box!')">Show Alert</button>
+    </div>
+    <div class="cards">
+      <h3>Prompt</h3>
+      <ul>
+        <li>window.prompt("message", "default")</li>
+        <li>Displays a dialog box that prompts the user for input</li>
+      </ul>
+       <button onclick="const userInput = prompt('Please enter your name:', ''); if (userInput !== null) { alert('Hello, ' + userInput + '!'); }">Show Prompt</button>
+    </div>
+    <div class="cards">
+      <h3>Confirm</h3>
+      <ul>
+        <li>window.confirm("message")</li>
+        <li>Displays a dialog box with a message and OK and Cancel buttons</li>
+      </ul>
+       <button onclick="const userConfirmed = confirm('Do you want to proceed?'); if (userConfirmed) { alert('You pressed OK!'); } else { alert('You pressed Cancel!'); }">Show Confirm</button>
+    </div>
+  </div>
+
+  <h2>Date Object</h2>
+  <div class="grid">
+        <div class="cards">
+      <h3>Methods to get Date and Time</h3>
+      <ul>
+        <li>getFullYear(): Returns the year (4 digits)</li>
+        <li>getMonth(): Returns the month (0-11)</li>
+        <li>getDate(): Returns the day of the month (1-31)</li>
+        <li>getDay(): Returns the day of the week (0-6)</li>
+        <li>getHours(): Returns the hour (0-23)</li>
+        <li>getMinutes(): Returns the minutes (0-59)</li>
+        <li>getSeconds(): Returns the seconds (0-59)</li>
+        <li>getMilliseconds(): Returns the milliseconds (0-999)</li>
+        <li>getTime(): Returns the number of milliseconds since January 1, 1970</li>
+      </ul>
+    </div>
+    <div class="cards">
+      <h3>Getting full year</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getFullYear()) // 2020
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getFullYear())">Show Full Year</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Month</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getMonth()) // 0-11
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getMonth())">Show Month</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Day</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getDate()) // 1-31
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getDate())">Show Day</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Hours</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getHours()) // 0-23
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getHours())">Show Hours</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Minutes</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getMinutes()) // 0-59
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getMinutes())">Show Minutes</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Seconds</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getSeconds()) // 0-59
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getSeconds())">Show Seconds</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Milliseconds</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getMilliseconds()) // 0-999
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getMilliseconds())">Show Milliseconds</button>
+    </div>
+    <div class="cards">
+      <h3>Getting Time</h3>
+      <p> const now = new Date() <br>
+          console.log(now.getTime()) // milliseconds since January 1, 1970
+      </p>
+      <h3> Try it</h3>
+      <button onclick="alert(now.getTime())">Show Time</button>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="cards">
+      <h3 class="timeh3">🙄 <br> If you are stupid and doesnt know which day is today click on the button dude</h3>
+      <button onclick="alert(today)">Show Current Date and Time</button>
+    </div>
+    <div class="cards">
+      <h3> 🥸Calculate the area of a triangle nerd
+      </h3>
+      <button onclick="triangleArea()">Calculate Area</button>
+      
+    </div>
+    <div class="cards">
+      <h3>Calculate the perimeter of a trinangle nerd supreme🥸</h3>
+       <button onclick="perimeter()">Calculate Perimeter</button>
+    </div>
+    <div class="cards">
+      <h3>Calculate the area of a rectanguler master nerd</h3>
+      <button onclick="rectangularArea()">Calculate Area</button>
+    </div>
+    <div class="cards">
+      <h3> Calculate the area of a Circle and circumference</h3>
+      <button onclick="circleArea()">Calculate the area</button>
+    </div>
+    <div class="cards">
+      <h3>Slope</h3>
+      <button onclick="slope()">Calculate Slope</button>
+    </div>
+    <div class="cards">
+      <h3>your weekly salary</h3>
+      <button onclick="salary()">Calculate Salary</button>
+    </div>
+    <div class="cards">
+      <h3>Its your name length more than 7?</h3>
+      <button onclick="namelength()">Check it idiot🤦</button>
+    </div>
+    <div class="cards">
+      <h3>Comprar your First and Last Name </h3>
+      <button onclick="firstlastname()"> Compare it</button>
+    </div>
+    <div class="cards">
+      <h3> 🥳 Thats all for today</h3>
+      <button onclick="born()"> Age of born</button>
+    </div>
+    <div class="cards">
+      <h3>How many second did you lifed?</h3>
+      <button onclick="secondy()">Calculate it</button>
+    </div>
+    <div class="cards">
+      <h3> 🙃</h3>
+      <button onclick="formatDate()">The End</button>
+    </div>
+  </div>
+  <script src="date.js"></script>
+  <script src="triangle.js"></script>
+  <script src="perimeter.js"></script>
+  <script src="rectangular.js"></script>
+  <script src="radius.js"></script>
+  <script src="slope.js"></script>
+  <script src="salary.js"></script>
+  <script src="name.js"></script>
+  <script src="firstlastname.js"></script>
+  <script src="born.js"></script>
+  <script src="secondy.js"></script>
+  <script src="formatDate.js"></script>
+  </body>
+</html>

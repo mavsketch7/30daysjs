@@ -1,0 +1,164 @@
+::selection {
+  background: #0a0a0a;
+  color: rgb(255, 255, 255);
+  text-shadow: none;
+}
+
+::-moz-selection {
+  background: #0a0a0a;
+  color: rgb(255, 255, 255);
+  text-shadow: none;
+}
+
+/*Palette colors*/
+:root{
+    --bgcolor: #efddd3;
+    --fontcolor:rgb(36, 36, 36);
+    --txtcolor:rgb(36, 36, 36);
+
+}
+.date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+}
+
+body{
+    margin:0;
+    font-family:Lato;
+    padding:0;
+    background-color:var(--bgcolor);
+}
+
+/*Fonts*/
+/*Custom font*/
+@font-face {
+  font-family: 'Tattoo';        
+  src: url(./font/tattoo.TTF) format('truetype');
+
+}
+
+h1{
+    font-family: 'Tattoo';
+    letter-spacing: 0.1em;
+    font-size: 36px;
+}
+h2{
+    font-family: 'Tattoo';
+    font-size:26px;
+    letter-spacing: 3px;
+    color:white;
+    background-color:#0a0a0a;
+    text-align: center;
+    padding: 1rem;
+    
+}
+p{
+    font-size: 18px;
+}
+ul{
+    list-style-type:square;
+}
+/*End fonts*/
+code{
+    padding:3px;
+    background-color:  rgb(168, 168, 168);
+    font-size:16px;
+}
+.header{
+    width: 100%;
+    border-bottom:1px solid #0a0a0a;
+    height:40px;
+}
+.hero{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-top:5vh;
+    text-align: center;
+    height: 90vh;
+    margin-bottom:5vh;
+}
+.tiger{
+    width: 420px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:start;
+    border:solid 1px black;
+    padding:0 1.5rem 1.5rem 1.5rem;
+    
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+.tattoo{
+  
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.tattoo img{
+    width:240px;
+    height:auto;
+
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 16px;
+}
+.banner{
+    padding:2rem;
+    display:flex;
+    justify-content: center;
+
+}
+.banner img{
+    width:200px;
+}
+.sword{
+    width:20% !important;
+    
+}
+
+
+/*Responsive*/
+@media (max-width:700px){ 
+    .tiger{
+        width: 280px;
+    }
+
+    .card{
+           border:solid 1px black;
+    padding:0 1.5rem 1.5rem 1.5rem;
+    width:80%;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    }
+    .tattoo{
+        width: 90%;
+    }
+    .tattoo img{
+        width: 200px;
+    
+    }
+    .grid{
+        display:grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        justify-content: center;
+        padding:4rem;
+    }
+    .sword{
+    width: 100px !important;
+}
+
+}
+/*End responsive*/

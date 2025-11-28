@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playwrite+IN:wght@100..400&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="header">
+     <p>ser</p>
+    </div>
+    <div class="date">Day 6: 24/09 🤓 </div>
+    <section class="hero">
+        <div class="title">
+            <h1><span style="font-size: 16px; font-weight: 300;"> another day studiying </span><BR><span style="font-size:clamp(24px, 8vw, 72px);"><i>Javascript</i></span></h1>
+        </div>
+        <div class="heroimg">
+        <h2 style="font-family: Playwrite IN;"> Loops </h2>
+        <p style="font-size:14px;"><i>Most of the activities we do in life are full of repetitions.
+        In programming languages to carry out repetitive task we use different kinds of loops.</i></p>
+        </div>
+    </section>
+    <section class="theory">
+        <div class="grid">
+
+            <div class="cards">
+                <div class="imghead loop1">
+                    
+                </div>
+                <h2> <span style="font-weight: 100;">for </span><span style="color:yellow">( )</span> Loop</h2>
+                <p>
+                    In this example we can see the structure of a Loop.
+                </p>
+                <div class="codebox">
+// For loop structure
+<span style="color:#ff7b72">for</span>(initialization, condition, increment/decrement){
+// code goes here
+
+<span style="color:#ff7b72"></span>for(<span style="color:#ff7b72">let</span> i = 0; i <= 5; i++){
+  console.log(i)
+}
+
+// 0 1 2 3 4 5
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="imghead loop2">
+
+                </div>
+                <h2><span style="font-weight: 100;">while </span><span style="color:yellow">( )</span> Loop</h2>
+                <p>
+                    Repeatedly executes a block of code as long as a specified <b>Boolean condition</b> remains <b>true.</b>
+                </p>
+                <div class="codebox">
+
+<span style="color:#ff7b72">let</span> i = 0
+<span style="color:#ff7b72">while</span> (i <= 5) {
+  console.log(i)
+  i++
+}
+
+// 0 1 2 3 4 5                    
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="imghead loop3">
+
+                </div>
+                <h2> <span style="font-weight: 100;">do while </span><span style="color:yellow">( )</span> Loop</h2>
+                <p>
+                    Is a control structure that executes a block of code at least once before checking a boolean condition to determinate if the loop should repeat.
+                </p>
+                <div class="codebox">
+<span style="color:#ff7b72">let</span> i = 0
+<span style="color:#ff7b72">do</span> {
+  console.log(i)
+  i++
+} <span style="color:#ff7b72">while</span> (i <= 5)
+
+// 0 1 2 3 4 5
+                </div>
+            </div>
+
+            <div class="cards">
+
+                <div class="imghead loop4">
+
+                </div>
+                <h2><span style="font-weight: 100;">for </span><span style="color:yellow">(of)</span> Loop</h2>
+                <p>
+                    We use for of loop for arrays. <br>
+                    It is very hand way to iterate through an array if we are not interested in the index of each element in the array.
+                </p>
+                <div class="codebox">
+<span style="color:#ff7b72">for</span> (<span style="color:#ff7b72">const</span> element <span style="color:#ff7b72">of</span> arr) {
+  // code goes here
+}
+<span style="color:#ff7b72">const</span> numbers = [1, 2, 3, 4, 5]
+<span style="color:#ff7b72"></span>for (const num of numbers) {
+  console.log(num)
+}
+// 1 2 3 4 5
+                </div>
+            </div>
+            <div class="cards">
+                <div class="imghead loop5">
+
+                </div>
+                <h2>Break</h2>
+                <p>
+                    Used to interrumpt a loop
+                </p>
+                <div class="codebox">
+    <span style="color:#ff7b72">for</span>(<span style="color:#ff7b72">ket</span> i=0; i <= 5; i++){  
+    <span style="color:#ff7b72">if</span>(i == 3){  
+    <span style="color:#ff7b72">break</span>
+    }
+    console.log(i)
+}  
+// 0 1 2
+                </div>
+            </div>
+            <div class="cards">
+                <div class="imghead loop6">
+
+                </div>
+                <h2>Continue</h2>
+                <p>
+                    We use the keyword continue to skip a certain iterations.
+                </p>
+                <div class="codebox">
+<span style="color:#ff7b72">for</span>(<span style="color:#ff7b72">let</span> i = 0; i <= 5; i++){
+  <span style="color:#ff7b72">if</span>(i == 3){
+    <span style="color:#ff7b72">continue</span>
+  }
+  console.log(i)
+}
+
+// 0 1 2 4 5
+                </div>
+            </div>
+        </div>
+    </section>
+  </body>
+  <footer></footer>
+</html>

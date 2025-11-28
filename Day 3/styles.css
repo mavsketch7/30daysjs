@@ -1,0 +1,102 @@
+body{
+    font-family: sans-serif;
+    background-color: #000000;
+    padding: 0;
+    color:rgb(233, 221, 200);
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    justify-content: center;
+}
+h1,h2{
+    text-align: center;
+    margin-top: 20px;
+}
+h2{
+    font-size: 40px;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    gap:16px;
+}
+.date{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    color: rgb(150, 150, 150);
+}
+.div{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+.cards img{
+    object-fit: fill;
+    border-radius: 16px;
+}
+.cards:has(h6){
+    background-color: transparent;
+    background-image: url('./img/this\ is\ fine.jpg');
+    background-size: cover;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid rgb(233, 221, 200);
+    border-radius: 16px;
+    padding: 20px 50px;
+    width: 400px;
+    height: auto;
+    background-color: rgb(29, 28, 26);
+    justify-content: space-between;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:60px;
+    column-gap: 10px;
+    justify-items: center;
+    
+}
+
+button{
+    background-color: rgb(233, 221, 200);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.timeh3{
+    text-align: center;
+    font-size: 30px;
+    margin: 0;
+}
+
+/*Responsive*/
+@media (max-width: 600px) {
+    .grid{
+        grid-template-columns: 1fr !important;
+    }
+    .div{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+    .cards{
+        width: 90%;
+        padding: 20px;
+    }
+    .cards:has(h6){
+   height: 300px ;
+}
+}
+

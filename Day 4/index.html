@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+  <div class="date">Day 4: 19/09 🐱</div>
+
+    <div class="header">
+        <div class="column">
+            <h1> Another day learning Javascript:<br>
+                 <span style="font-size:42px";><b>Conditionals</b></span></h1>
+            <p>Conditional statements are used for make decisions based on different conditions. By default in Javascript script executed sequentially from top to bottom</p>
+            <div class="headerimg">
+                <img src="./img/laptopjs.webp" alt="laptop with code">
+            </div>
+        </div>
+        <div class="contentsect">
+            <div class="column">
+                <div class="grid">
+                    <div class="content">
+                        <h2>If the processing logic require, can be altered in two ways</h2>
+                        <ul>
+                            <li>By using conditional statements</li>
+                            <li>By using loops</li>
+                        </ul>
+                    </div>
+                    <div class="notes">
+                        <h2><b>Conditional</b> statements</h2>
+                        <ul>
+                            <li>if</li>
+                            <li>else if</li>
+                            <li>else</li>
+                            <li>switch</li>
+                        </ul>
+                    </div>
+                    <div class="cards">
+                        <h2>If</h2>
+                        <p>Is to used check if a condition is true and execute the block code. To create a condition, we need <i>if</i> keyword, condition inside a parenthesis and block of code inside a curly bracket ({})</p>
+                        <button onclick="hideshow(this)"> Show code example</button>
+                        <div  class="codebox">
+                            <code> 
+                             // syntax
+                             if (condition) {
+                             //this part of code runs for truthy condition
+                             }
+                            </code>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <h2>If Else</h2>
+                        <p>If condition is true the first block will be executed, if not the else condition will be executed.</p>
+                        <button onclick="hideshow(this)"> Show code example</button>
+                        <div  class="codebox">
+                            <code> 
+                             // syntax
+                             if (condition) {
+                             //this part of code runs for truthy condition
+                             } else {
+                             //this part of code runs for falsy condition
+                             }
+                            </code>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <h2>If Else If</h2>
+                        <p>On our daily life, we make decisions on daily basis. We make decisions not by checking one or two conditions instead we make decisions based on multiple conditions. As similar to our daily life, programming is also full of conditions. We use else if when we have multiple conditions.</p>
+                        <button onclick="hideshow(this)"> Show code example</button>
+                        <div class="codebox">
+                            <code> 
+                             // syntax
+                             if (condition1) {
+                             //this part of code runs for truthy condition1
+                             } else if (condition2) {
+                             //this part of code runs for truthy condition2
+                             } else {
+                             //this part of code runs for falsy condition1 and condition2
+                             }
+                            </code>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <h2>Switch</h2>
+                        <p>Is an alternative of <b>if else if else else</b>. Starts with a <i>switch</i> keyword followed by a parenthesis and code block.
+                        Inside the code block we will have different cases. Case block runs if the value in the switch statement parenthesis matches with the case value. The break statement is to terminate execution so the code execution does not go down after the condition is satisfied. The default block runs if all the cases don't satisfy the condition.</p>
+                        <button onclick="hideshow(this)"> Show code example</button>
+                        <div class="codebox">
+                            <code>
+                              switch(caseValue){
+                                case 1:
+                                    // code
+                                    break
+                                case 2:
+                                // code
+                                break
+                                case 3:
+                                // code
+                                break
+                                default:
+                                // code
+                                }  
+                            </code>
+                        </div>
+                    </div>
+                    <div class="cards">
+                        <h2>Ternary Operators</h2>
+                        <p>Another way to write conditionals is using ternary operators. We have covered this in other sections</p>
+                        <button onclick="hideshow(this)"> Show code example</button>
+                        <div  class="codebox">
+                            <code>
+                             let isRaining = true
+                             isRaining
+                                ? console.log('You need a rain coat.')
+                                : console.log('No need for a rain coat.')
+                            </code>
+                        </div>
+                    </div>
+                    <div class="cards end">
+                        <h2>End of theory now you have to practise</h2>
+                    </div>
+
+
+                    
+                </div>
+            
+            </div>
+        </div>
+        <div class="exercises">
+            <div class="column">
+            <div class="grid">
+                <div class="content">
+                    <h2>Exercises Time to practise what you have learned</h2>
+                </div>
+                <div class="cardse">
+                    <h3> <b>1. </b>Get user input using prompt(“Enter your age:”). If user is 18 or older , give feedback:'You are old enough to drive' but if not 18 give another feedback stating to wait for the number of years he needs to turn 18.</h3>
+
+                </div>
+                <div class="cardse">
+                    <h3><b>2. </b>Compare the values of myAge and yourAge using if … else. Based on the comparison and log the result to console stating who is older (me or you). Use prompt(“Enter your age:”) to get the age as input. </h3>
+                </div>
+                <div class="cardse">
+                    <h3><b>3. </b>If a is greater than b return 'a is greater than b' else 'a is less than b'. Try to implement it in two ways: using if else and ternary operator.</h3>
+                </div>
+            
+                    
+                    
+            </div>
+            </div>
+        </div>
+        <div class="contentsect">
+            <div class="column">
+            <div class="grid">
+                <div class="content">
+                    <h2>Solutions</h2>
+                </div>
+                <div class="cards">
+                    <h3> <b>1. </b>Get user input using prompt(“Enter your age:”). If user is 18 or older , give feedback:'You are old enough to drive' but if not 18 give another feedback stating to wait for the number of years he needs to turn 18.</h3>
+                    
+                     <button onclick="driveage()"> Try it yourself</button>
+                    <button onclick="hideshow(this)"> Show solution</button>
+                   
+                    <div  class="codebox">
+                        <code> 
+                            function driveage(){
+                            let age = prompt("Enter your age:");
+                            if (age >= 18) {
+                                alert("You are old enough to drive");
+                            } else {
+                                let agediff = 18 - age;
+                                alert ('You need to wait' + '' + agediff + ' years to drive');
+                            }
+                            }
+                        </code>
+                    </div>
+                </div>
+                <div class="cards">
+                    <h3><b>2. </b>Compare the values of myAge and yourAge using if … else. Based on the comparison and log the result to console stating who is older (me or you). Use prompt(“Enter your age:”) to get the age as input. </h3>
+                    <button onclick="compareAge()"> Try it yourself</button>
+                    <button onclick="hideshow(this)"> Show solution</button>
+                    <div  class="codebox">
+                        <code> 
+                         let myAge = 25
+                         let yourAge = prompt("Enter your age:")
+                         if (myAge &gt; yourAge) {
+                            let ageDiff = myAge - yourAge
+                            console.log(`I am ${ageDiff} years older than you`)
+                         } else if (myAge &lt; yourAge) {
+                            let ageDiff = yourAge - myAge
+                            console.log(`You are ${ageDiff} years older than me`)
+                         } else {
+                            console.log('We are of the same age')
+                         }
+                        </code>
+                    </div>
+                </div>
+                <div class="cards">
+                    <h3> Put your score from 0 - to 100 points and know your student grade</h3>
+                    <button onclick="scores()">Know your student grade</button>
+                </div>
+                <div class="cards">
+                    <h3>Which season is?</h3>
+                    <button onclick="season()">know it</button>
+                </div>
+                <div class="cards">
+                    <h3> Is a workday?</h3>
+                    <button onclick="workday()"> Check it</button>
+                </div>
+                <div class="cards">
+                    <h3> How many days has this month?</h3>
+                    <button onclick="daysmonth()">Test it</button>
+                </div>
+            </div>
+        
+    </div>
+ <script src="hideswhow.js"></script> 
+ <script src="ex1.js"></script>     
+ <script src="ex2.js"></script>
+ <script src="score.js"></script>
+ <script src="seasons.js"></script>
+ <script src="weekend.js"></script>
+ <script src="daysmonth.js"></script>
+</body>
+</html>
